@@ -22,6 +22,11 @@ export class SettlementProcessor {
       // return this.toResult(transaction);
     }
 
+    if (transaction.processedProviderEventIds.has(callback.providerEventId)) {
+      // an early return
+      return this.toResult(transaction);
+    }
+
     if (callback.status === "success") {
 
       if(transaction.status === "successful") {
@@ -43,7 +48,7 @@ export class SettlementProcessor {
     }
 
     // callback status is "failed"
-    if(transaction.status === "failed") {
+    if (transaction.status === "failed" || transaction.status === "successful") {
       return this.toResult(transaction);
     }
 
