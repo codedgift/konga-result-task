@@ -1,0 +1,20 @@
+{
+  "name": "senior-engineer-interview-kit",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Hands-on senior software engineering interview kit for fintech and adtech systems.",
+  "scripts": {
+    "test": "vitest run",
+    "test:fintech-mini": "vitest run challenges/fintech/mini-app/tests/transfer.service.test.ts",
+    "test:fintech-bug-hunt": "vitest run challenges/fintech/bug-hunt/tests/settlement.processor.test.ts",
+    "test:adtech-mini": "vitest run challenges/adtech/mini-app/tests/attribution.service.test.ts",
+    "test:adtech-bug-hunt": "vitest run challenges/adtech/bug-hunt/tests/budget.pacer.test.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.10",
+    "typescript": "^5.5.3",
+    "vitest": "^1.6.0"
+  }
+}
